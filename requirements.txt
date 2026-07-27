@@ -1,0 +1,6 @@
+# th-video-pipeline 依赖声明（由 scripts/pipeline.py setup 使用）
+# torch / torchaudio 由 setup 单独按 CPU/CUDA 索引安装，故不在此列出。
+# 版本为已实测可用组合；yt-dlp 更新频繁，仅设下限以跟随站点适配修复。
+yt-dlp>=2025.6.9
+faster-whisper==1.2.1
+demucs==4.1.0

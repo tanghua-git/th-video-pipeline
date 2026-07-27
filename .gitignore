@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+
+# 本地模型缓存（首次运行自动下载，不应入库）
+models/
+
+# 环境与密钥
+.env
+*.local
+
+# 操作系统
+.DS_Store
+Thumbs.db
